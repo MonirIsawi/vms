@@ -3023,6 +3023,11 @@ namespace iSpyApplication
             OpenUrl(Website + "/subscribe.aspx");
         }
 
+        public static void GoCancelSubscription()
+        {
+            OpenUrl(Website + "/cancel-subscription.aspx");
+        }
+
         public static void OpenUrl(string url)
         {
             try
