@@ -343,6 +343,7 @@ namespace iSpyApplication
             Text = LocRm.GetString("WebServerSettings");
             btnTroubleshooting.Text = LocRm.GetString("troubleshooting");
             llblHelp.Text = LocRm.GetString("help");
+            llblCancelSubscription.Text = LocRm.GetString("CancelSubscription");
             LocRm.SetString(chkEnableIPv6, "EnableIPv6");
         }
 
@@ -386,6 +387,11 @@ namespace iSpyApplication
         private void llblHelp_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
         {
             MainForm.OpenUrl( MainForm.Website+"/userguide-connecting.aspx");
+        }
+
+        private void llblCancelSubscription_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
+        {
+            MainForm.GoCancelSubscription();
         }
 
 

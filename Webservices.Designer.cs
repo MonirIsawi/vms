@@ -61,6 +61,7 @@ namespace iSpyApplication
             this.label5 = new System.Windows.Forms.Label();
             this.button2 = new System.Windows.Forms.Button();
             this.btnTroubleshooting = new System.Windows.Forms.Button();
+            this.llblCancelSubscription = new System.Windows.Forms.LinkLabel();
             this.tableLayoutPanel1 = new System.Windows.Forms.TableLayoutPanel();
             this.chkBindSpecific = new System.Windows.Forms.CheckBox();
             this.chkEnableIPv6 = new System.Windows.Forms.CheckBox();
@@ -238,6 +239,17 @@ namespace iSpyApplication
             this.llblHelp.TabStop = true;
             this.llblHelp.Text = "Help";
             this.llblHelp.LinkClicked += new System.Windows.Forms.LinkLabelLinkClickedEventHandler(this.llblHelp_LinkClicked);
+            // 
+            // llblCancelSubscription
+            // 
+            this.llblCancelSubscription.AutoSize = true;
+            this.llblCancelSubscription.Margin = new System.Windows.Forms.Padding(3, 8, 3, 0);
+            this.llblCancelSubscription.Name = "llblCancelSubscription";
+            this.llblCancelSubscription.Size = new System.Drawing.Size(120, 17);
+            this.llblCancelSubscription.TabIndex = 63;
+            this.llblCancelSubscription.TabStop = true;
+            this.llblCancelSubscription.Text = "Cancel Subscription";
+            this.llblCancelSubscription.LinkClicked += new System.Windows.Forms.LinkLabelLinkClickedEventHandler(this.llblCancelSubscription_LinkClicked);
             // 
             // tcIPMode
             // 
@@ -535,6 +547,7 @@ namespace iSpyApplication
             this.flowLayoutPanel1.Controls.Add(this.btnTroubleshooting);
             this.flowLayoutPanel1.Controls.Add(this.button2);
             this.flowLayoutPanel1.Controls.Add(this.llblHelp);
+            this.flowLayoutPanel1.Controls.Add(this.llblCancelSubscription);
             this.flowLayoutPanel1.Dock = System.Windows.Forms.DockStyle.Bottom;
             this.flowLayoutPanel1.Location = new System.Drawing.Point(6, 558);
             this.flowLayoutPanel1.Name = "flowLayoutPanel1";
@@ -619,5 +632,6 @@ namespace iSpyApplication
         private System.Windows.Forms.NumericUpDown txtWANPort;
         private System.Windows.Forms.CheckBox chkEnableIPv6;
         private System.Windows.Forms.CheckBox chkBindSpecific;
+        private System.Windows.Forms.LinkLabel llblCancelSubscription;
     }
 }
