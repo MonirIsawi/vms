@@ -346,3 +346,4 @@ ehthumbs.db
 ehthumbs_vista.db
 signing/
 Builds/*.zip
+.nuget/nuget.exe
